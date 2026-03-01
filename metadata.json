@@ -1,0 +1,5 @@
+{
+  "name": "GenAI Quiz Master",
+  "description": "An adaptive, high-difficulty MCQ quiz platform powered by Gemini. Features timed tests, question navigation, and progressive difficulty levels.",
+  "requestFramePermissions": []
+}
